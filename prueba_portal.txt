@@ -1,0 +1,7 @@
+1 5 5
+0 0 0
+0 4 4
+monstruos
+portales
+0 1 0 0 4 0
+escaleras
